@@ -60,11 +60,6 @@ npm run dev
 
 ---
 
-## 📸 Screenshots
-
-(Add dashboard screenshots here)
-
----
 
 ## 👩‍💻 Author
 
